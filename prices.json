@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 15:49:14",
+  "updated_at": "2026-12-08 19:10:38",
   "count": 449,
   "items": [
     {
@@ -2765,21 +2765,21 @@
       "sub": "M.2",
       "detail": "NVMe / M.2 SSD",
       "name": "8G DDR4 하이닉스",
-      "price": 25000
-    },
-    {
-      "category": "SSD",
-      "sub": "M.2",
-      "detail": "NVMe / M.2 SSD",
-      "name": "8G DDR4 외산",
       "price": 20000
     },
     {
       "category": "SSD",
       "sub": "M.2",
       "detail": "NVMe / M.2 SSD",
+      "name": "8G DDR4 외산",
+      "price": 18000
+    },
+    {
+      "category": "SSD",
+      "sub": "M.2",
+      "detail": "NVMe / M.2 SSD",
       "name": "4G DDR4 하이닉스",
-      "price": 10000
+      "price": 8000
     },
     {
       "category": "SSD",
@@ -3541,9 +3541,9 @@
     "32G DDR4 외산": 100000,
     "16G DDR4 하이닉스": 50000,
     "16G DDR4 외산": 45000,
-    "8G DDR4 하이닉스": 25000,
-    "8G DDR4 외산": 20000,
-    "4G DDR4 하이닉스": 10000,
+    "8G DDR4 하이닉스": 20000,
+    "8G DDR4 외산": 18000,
+    "4G DDR4 하이닉스": 8000,
     "4G DDR4 외산": 7000,
     "32G DDR5 외산": 230000,
     "16G DDR5 외산": 130000,
