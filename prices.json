@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 14:53:09",
+  "updated_at": "2026-12-23 14:09:24",
   "count": 449,
   "items": [
     {
@@ -777,56 +777,56 @@
       "sub": "INTEL",
       "detail": "7세대",
       "name": "카비I5 7600K",
-      "price": 11000
-    },
-    {
-      "category": "CPU",
-      "sub": "INTEL",
-      "detail": "7세대",
-      "name": "카비I5 7600",
-      "price": 11000
-    },
-    {
-      "category": "CPU",
-      "sub": "INTEL",
-      "detail": "7세대",
-      "name": "카비I5 7500",
-      "price": 11000
-    },
-    {
-      "category": "CPU",
-      "sub": "INTEL",
-      "detail": "7세대",
-      "name": "카비I5 7400",
       "price": 10000
     },
     {
       "category": "CPU",
       "sub": "INTEL",
       "detail": "7세대",
+      "name": "카비I5 7600",
+      "price": 10000
+    },
+    {
+      "category": "CPU",
+      "sub": "INTEL",
+      "detail": "7세대",
+      "name": "카비I5 7500",
+      "price": 10000
+    },
+    {
+      "category": "CPU",
+      "sub": "INTEL",
+      "detail": "7세대",
+      "name": "카비I5 7400",
+      "price": 9000
+    },
+    {
+      "category": "CPU",
+      "sub": "INTEL",
+      "detail": "7세대",
       "name": "카비I3 7350K",
-      "price": 800
+      "price": 400
     },
     {
       "category": "CPU",
       "sub": "INTEL",
       "detail": "7세대",
       "name": "카비I3 7320",
-      "price": 800
+      "price": 400
     },
     {
       "category": "CPU",
       "sub": "INTEL",
       "detail": "7세대",
       "name": "카비I3 7300",
-      "price": 800
+      "price": 400
     },
     {
       "category": "CPU",
       "sub": "INTEL",
       "detail": "7세대",
       "name": "카비I3 7100",
-      "price": 800
+      "price": 400
     },
     {
       "category": "CPU",
@@ -3257,14 +3257,14 @@
     "스카이G3900": 100,
     "카비I7 7700K": 37000,
     "카비I7 7700": 35000,
-    "카비I5 7600K": 11000,
-    "카비I5 7600": 11000,
-    "카비I5 7500": 11000,
-    "카비I5 7400": 10000,
-    "카비I3 7350K": 800,
-    "카비I3 7320": 800,
-    "카비I3 7300": 800,
-    "카비I3 7100": 800,
+    "카비I5 7600K": 10000,
+    "카비I5 7600": 10000,
+    "카비I5 7500": 10000,
+    "카비I5 7400": 9000,
+    "카비I3 7350K": 400,
+    "카비I3 7320": 400,
+    "카비I3 7300": 400,
+    "카비I3 7100": 400,
     "카비G4620": 300,
     "카비G4600": 300,
     "카비G4560": 300,
